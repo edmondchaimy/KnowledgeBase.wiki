@@ -1,7 +1,7 @@
-# Windows 10 or 11 Product Key Activation
+# Windows 11 Product Key Activation
 _Open Powershell 5.1 or 7.1 above with Administrator_
 
-## Windows 10 or 11 Products Key List
+**Windows 10 or 11 Products Key List**
 * Home: TX9XD-98N7V-6WMQ6-BX7FG-H8Q99
 * Home N: 3KHY7-WNT83-DGQKR-F7HPR-844BM
 * Home Single Language: 7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH
@@ -13,13 +13,9 @@ _Open Powershell 5.1 or 7.1 above with Administrator_
 * Enterprise: NPPR9-FWDCX-D2C8J-H872K-2YT43
 * Enterprise N: DPH2V-TTNVB-4X9Q3-TJR4H-KHJW4
 
-### Check Product Key (Optional)
+**Check Product Key (Optional)**
 `slmgr.vbs -xpr`
 
-1. ### Erase the previous Product Key
-   `slmgr.vbs /upk`
-2. ### Installing Product Key
-   `slmgr /ipk <Product Key>`
-3. ### Activation
-   `slmgr /skms kms8.msguides.com`
-   `slmgr /ato`
+1. **Erase the previous Product Key**: `slmgr.vbs /upk`
+2. **Installing Product Key**: `slmgr /ipk <Product Key>`
+3. **Activation**: `slmgr /skms kms8.msguides.com` then `slmgr /ato`
